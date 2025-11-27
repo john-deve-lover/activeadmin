@@ -49,6 +49,7 @@ module ActiveAdmin
   autoload :TableBuilder, "active_admin/table_builder"
   autoload :ViewHelpers, "active_admin/view_helpers"
   autoload :Views, "active_admin/views"
+  require_relative "active_admin/views/index_as_table"
 
   class << self
 

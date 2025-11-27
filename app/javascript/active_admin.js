@@ -1,4 +1,4 @@
-import "flowbite"
+import "bootstrap"
 import Rails from "@rails/ujs"
 import "active_admin/features/batch_actions"
 import "active_admin/features/dark_mode_toggle"

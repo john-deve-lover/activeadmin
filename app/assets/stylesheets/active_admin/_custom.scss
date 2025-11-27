@@ -1,0 +1,91 @@
+// Custom styles for Nutrifood theme
+
+// Variables
+$primary: #ffc107;
+$dark: #343a40;
+$light: #f8f9fa;
+$white: #fff;
+$gray-100: #f8f9fa;
+$gray-200: #e9ecef;
+$gray-300: #dee2e6;
+$gray-400: #ced4da;
+$gray-500: #adb5bd;
+$gray-600: #6c757d;
+$gray-700: #495057;
+$gray-800: #343a40;
+$gray-900: #212529;
+$black: #000;
+
+// Navbar
+.navbar {
+  .navbar-brand {
+    font-weight: bold;
+  }
+  .dropdown-toggle {
+    color: $white;
+  }
+}
+
+// Breadcrumb
+.breadcrumb {
+  background-color: transparent;
+  padding: 0;
+  margin-bottom: 0;
+  .breadcrumb-item {
+    a {
+      color: $dark;
+    }
+    &.active {
+      color: $gray-600;
+    }
+  }
+}
+
+// Table
+.table {
+  thead th {
+    background-color: $gray-100;
+    border-bottom-width: 1px;
+    font-weight: bold;
+  }
+  tbody tr {
+    &:nth-of-type(odd) {
+      background-color: $white;
+    }
+    &:nth-of-type(even) {
+      background-color: $gray-100;
+    }
+  }
+  .action-column {
+    width: 100px;
+    text-align: center;
+  }
+}
+
+// Pagination
+.pagination {
+  .page-item {
+    .page-link {
+      color: $dark;
+    }
+    &.active .page-link {
+      background-color: $primary;
+      border-color: $primary;
+      color: $white;
+    }
+    &.disabled .page-link {
+      color: $gray-500;
+    }
+  }
+}
+
+// Filters
+.card {
+  .card-body {
+    .filter_form {
+      .filter_form_field {
+        margin-bottom: 1rem;
+      }
+    }
+  }
+}

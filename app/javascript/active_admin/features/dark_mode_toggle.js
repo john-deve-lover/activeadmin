@@ -4,11 +4,12 @@ const THEME_KEY = "theme";
 const darkModeMedia = window.matchMedia('(prefers-color-scheme: dark)');
 
 const setTheme = () => {
-  // On page load or when changing themes, best to add inline in `head` to avoid FOUC
-  if (localStorage.getItem(THEME_KEY) === 'dark' || (!(THEME_KEY in localStorage) && darkModeMedia.matches)) {
-    document.documentElement.classList.add('dark');
-  } else {
-    document.documentElement.classList.remove('dark');
+  const theme = localStorage.getItem(THEME_KEY) || (darkModeMedia.matches ? 'dark' : 'light');
+  document.documentElement.setAttribute('data-bs-theme', theme);
+  const icon = document.querySelector('.dark-mode-toggle i');
+  if (icon) {
+    icon.classList.toggle('bi-moon-fill', theme === 'light');
+    icon.classList.toggle('bi-sun-fill', theme === 'dark');
   }
 }
 
